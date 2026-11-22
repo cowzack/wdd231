@@ -23,7 +23,7 @@ menuButton.addEventListener("click", () => {
 });
 
 // OpenWeatherMap API settings
-const API_KEY = "YOUR_OPENWEATHERMAP_API_KEY";
+const API_KEY = "17002de450c47bcf8b54aa0135ab8857";
 
 // Coordinates for Iba, Zambales
 const LATITUDE = 15.327;
