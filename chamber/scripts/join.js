@@ -1,4 +1,27 @@
 
+// ==========================================
+// MOBILE NAVIGATION
+// ==========================================
+
+const menuButton = document.querySelector("#menu-button");
+const navigation = document.querySelector("#navigation");
+
+menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", isOpen);
+    menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    menuButton.textContent = isOpen ? "✕" : "☰";
+});
+
+// ==========================================
+// JOIN PAGE FUNCTIONALITY
+// ==========================================
+
 // Set the timestamp when the page loads
 const timestampField = document.querySelector("#timestamp");
 

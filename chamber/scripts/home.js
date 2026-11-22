@@ -3,8 +3,27 @@
 // ZAMBALES CHAMBER OF COMMERCE HOME PAGE
 // ==========================================
 
+// ==========================================
+// MOBILE NAVIGATION
+// ==========================================
+
+const menuButton = document.querySelector("#menu-button");
+const navigation = document.querySelector("#navigation");
+
+menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", isOpen);
+    menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    menuButton.textContent = isOpen ? "✕" : "☰";
+});
+
 // OpenWeatherMap API settings
-const API_KEY = "17002de450c47bcf8b54aa0135ab8857";
+const API_KEY = "YOUR_OPENWEATHERMAP_API_KEY";
 
 // Coordinates for Iba, Zambales
 const LATITUDE = 15.327;
@@ -266,3 +285,4 @@ document.addEventListener("DOMContentLoaded", () => {
     loadSpotlights();
     loadWeather();
 });
+

@@ -8,6 +8,22 @@ const membersContainer = document.querySelector("#members-container");
 const gridButton = document.querySelector("#grid-view");
 const listButton = document.querySelector("#list-view");
 
+// Mobile Navigation
+const menuButton = document.querySelector("#menu-button");
+const navigation = document.querySelector("#navigation");
+
+menuButton.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", isOpen);
+    menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    menuButton.textContent = isOpen ? "✕" : "☰";
+});
+
 // Membership level names
 function getMembershipName(level) {
     switch (level) {
