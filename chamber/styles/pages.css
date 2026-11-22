@@ -201,3 +201,261 @@
         grid-column: 1 / -1;
     }
 }
+
+
+/* JOIN PAGE STYLES */
+
+.join-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.join-main > h1 {
+    color: #17466b;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.join-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+}
+
+.join-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.application-section,
+.membership-section {
+    background: #ffffff;
+    padding: 1.5rem;
+    border: 1px solid #d5dce1;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.application-section h2,
+.membership-section h2 {
+    color: #17466b;
+    border-bottom: 2px solid #238c91;
+    padding-bottom: 0.7rem;
+}
+
+#membership-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#membership-form > label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: #263238;
+}
+
+#membership-form input:not([type="radio"]):not([type="submit"]),
+#membership-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #aebbc4;
+    border-radius: 5px;
+    font: inherit;
+}
+
+#membership-form input:focus,
+#membership-form textarea:focus {
+    outline: 3px solid #238c91;
+    outline-offset: 2px;
+}
+
+.membership-selection {
+    border: 1px solid #d5dce1;
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+.membership-selection legend {
+    color: #17466b;
+    font-weight: 700;
+    padding: 0 0.5rem;
+}
+
+.membership-selection label {
+    display: block;
+    margin: 0.8rem 0;
+}
+
+#membership-form input[type="submit"] {
+    padding: 1rem;
+    background: #17466b;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#membership-form input[type="submit"]:hover,
+#membership-form input[type="submit"]:focus {
+    background: #238c91;
+}
+
+.membership-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.membership-card {
+    background: #f5f7f8;
+    border: 1px solid #d5dce1;
+    border-top: 5px solid #238c91;
+    border-radius: 8px;
+    padding: 1.2rem;
+    text-align: center;
+    opacity: 0;
+    animation: cardEntrance 0.7s ease forwards;
+}
+
+.membership-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.membership-card:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.membership-card:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+.membership-card:nth-child(4) {
+    animation-delay: 0.7s;
+}
+
+@keyframes cardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.membership-card h3 {
+    color: #17466b;
+}
+
+.membership-card button,
+dialog button {
+    background: #17466b;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 0.7rem 1rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.membership-card button:hover,
+dialog button:hover {
+    background: #238c91;
+}
+
+dialog {
+    width: min(90%, 500px);
+    border: none;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+dialog h2 {
+    color: #17466b;
+}
+
+dialog li {
+    margin-bottom: 0.7rem;
+    line-height: 1.5;
+}
+
+@media screen and (min-width: 768px) {
+    .join-layout {
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: start;
+    }
+
+    .membership-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .membership-card {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* THANK YOU PAGE STYLES */
+
+.thankyou-main {
+    max-width: 850px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+.thankyou-card {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid #d5dce1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.thankyou-card h1,
+.thankyou-card h2 {
+    color: #17466b;
+}
+
+.thankyou-card h1 {
+    text-align: center;
+}
+
+.thankyou-card > p {
+    line-height: 1.6;
+}
+
+#application-details {
+    background: #f5f7f8;
+    padding: 1rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+}
+
+#application-details p {
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    border-bottom: 1px solid #d5dce1;
+    padding-bottom: 0.5rem;
+}
+
+.thankyou-card .cta-button {
+    display: inline-block;
+}
