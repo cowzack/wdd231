@@ -1,0 +1,142 @@
+
+/* =================================
+   EXPLORE ZAMBALES - DESKTOP STYLES
+================================= */
+
+@media screen and (min-width: 768px) {
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    #navigation {
+        display: block;
+    }
+
+    #navigation ul {
+        flex-direction: row;
+        gap: 0.5rem;
+        margin-top: 0;
+    }
+
+    #navigation a {
+        padding: 0.7rem 1rem;
+        border-bottom: none;
+        border-radius: 5px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 4rem 5%;
+    }
+
+    .hero-content {
+        margin-left: 5%;
+        text-align: left;
+    }
+
+    .hero h2 {
+        font-size: 3rem;
+    }
+
+    .welcome-section,
+    .featured-section {
+        padding: 4rem 5%;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .developer-info {
+        border-top: none;
+        padding-top: 0;
+        text-align: right;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .destination-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .destination-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .page-heading {
+        padding: 4rem 5%;
+    }
+
+    .page-heading h2 {
+        font-size: 2.7rem;
+    }
+
+    .destinations-section {
+        padding: 4rem 5%;
+    }
+
+    .filter-container {
+        flex-direction: row;
+        align-items: center;
+        max-width: 450px;
+        justify-content: center;
+    }
+
+    .filter-container select {
+        flex: 1;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .guide-section,
+    .packing-section {
+        padding: 4rem 5%;
+    }
+
+    .guide-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .guide-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .guide-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .about-section,
+    .feedback-section {
+        padding: 4rem 2rem;
+    }
+
+    .form-result-section {
+        padding: 5rem 2rem;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .weather-section {
+        padding: 4rem 5%;
+    }
+}

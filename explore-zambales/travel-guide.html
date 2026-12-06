@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Lex Jared Gagatam">
+    <meta name="description" content="Plan your trip to Zambales with helpful travel tips, transportation information, and visitor recommendations.">
+
+    <meta property="og:title" content="Travel Guide | Explore Zambales">
+    <meta property="og:description" content="Find helpful travel information and tips for exploring Zambales, Philippines.">
+    <meta property="og:type" content="website">
+
+    <title>Travel Guide | Explore Zambales</title>
+
+    <link rel="icon" href="images/logo.webp" type="image/webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/travel-guide.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="site-branding">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.webp" alt="Explore Zambales logo" width="60" height="60">
+            </a>
+
+            <div>
+                <h1>Explore Zambales</h1>
+                <p>Discover the Beauty of Zambales</p>
+            </div>
+        </div>
+
+        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="travel-guide.html" class="active" aria-current="page">Travel Guide</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h2>Plan Your Zambales Adventure</h2>
+            <p>
+                Prepare for your trip with helpful information,
+                practical travel tips, and recommendations.
+            </p>
+        </section>
+
+        <section class="guide-section">
+            <h2>Travel Information</h2>
+
+            <div class="guide-grid">
+                <article class="guide-card">
+                    <h3>Getting to Zambales</h3>
+                    <p>
+                        Zambales can be reached by land from Metro Manila
+                        and nearby provinces. Buses and private vehicles
+                        are common transportation options.
+                    </p>
+                </article>
+
+                <article class="guide-card">
+                    <h3>Getting Around</h3>
+                    <p>
+                        Depending on your destination, you can travel
+                        using buses, jeepneys, tricycles, vans, or
+                        private transportation.
+                    </p>
+                </article>
+
+                <article class="guide-card">
+                    <h3>Best Time to Visit</h3>
+                    <p>
+                        The dry season is generally preferred for beach
+                        trips and outdoor activities. Always check the
+                        weather forecast before traveling.
+                    </p>
+                </article>
+
+                <article class="guide-card">
+                    <h3>What to Bring</h3>
+                    <p>
+                        Pack comfortable clothing, sunscreen, drinking
+                        water, personal essentials, and appropriate
+                        footwear for your activities.
+                    </p>
+                </article>
+
+                <article class="guide-card">
+                    <h3>Travel Responsibly</h3>
+                    <p>
+                        Keep beaches clean, respect local communities,
+                        follow destination rules, and avoid disturbing
+                        wildlife and natural habitats.
+                    </p>
+                </article>
+
+                <article class="guide-card">
+                    <h3>Stay Safe</h3>
+                    <p>
+                        Follow local safety advisories, pay attention
+                        to weather conditions, and listen to guides
+                        and local authorities.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="packing-section">
+            <h2>Travel Packing Checklist</h2>
+            <p>Use this checklist to prepare for your Zambales trip.</p>
+
+            <ul id="packing-list">
+                <li>
+                    <label>
+                        <input type="checkbox" value="Clothing">
+                        Comfortable clothing
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" value="Sunscreen">
+                        Sunscreen
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" value="Water">
+                        Reusable water bottle
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" value="First Aid Kit">
+                        Basic first-aid kit
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" value="Identification">
+                        Valid identification
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" value="Cash">
+                        Cash and payment essentials
+                    </label>
+                </li>
+            </ul>
+
+            <p id="packing-progress" aria-live="polite">
+                0 of 6 items packed
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>Explore Zambales</h2>
+                <p>Discover the Beauty of Zambales</p>
+                <p>Zambales, Philippines</p>
+            </div>
+
+            <div class="developer-info">
+                <p>Developed by Lex Jared Gagatam</p>
+                <p>&copy; <span id="current-year"></span> Explore Zambales</p>
+                <p>Last Modified: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

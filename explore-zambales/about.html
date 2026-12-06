@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Lex Jared Gagatam">
+    <meta name="description" content="Learn about Explore Zambales, a website dedicated to helping visitors discover the beauty and attractions of Zambales, Philippines.">
+
+    <meta property="og:title" content="About | Explore Zambales">
+    <meta property="og:description" content="Learn more about the purpose of Explore Zambales and share your travel interests.">
+    <meta property="og:type" content="website">
+
+    <title>About | Explore Zambales</title>
+
+    <link rel="icon" href="images/logo.webp" type="image/webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/about.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="site-branding">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.webp" alt="Explore Zambales logo" width="60" height="60">
+            </a>
+
+            <div>
+                <h1>Explore Zambales</h1>
+                <p>Discover the Beauty of Zambales</p>
+            </div>
+        </div>
+
+        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="travel-guide.html">Travel Guide</a></li>
+                <li><a href="about.html" class="active" aria-current="page">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h2>About Explore Zambales</h2>
+            <p>
+                Discover the story and purpose behind this guide
+                to the beautiful province of Zambales.
+            </p>
+        </section>
+
+        <section class="about-section">
+            <h2>Our Purpose</h2>
+            <p>
+                Explore Zambales is a tourism information website
+                created to help travelers discover the natural beauty
+                and attractions of Zambales, Philippines.
+            </p>
+            <p>
+                From beautiful beaches and islands to mountains
+                and local attractions, this website provides
+                destination information and practical travel tips
+                to help visitors plan their adventures.
+            </p>
+        </section>
+
+        <section class="about-section mission-section">
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is to encourage responsible tourism
+                by sharing useful information about Zambales,
+                promoting local destinations, and reminding
+                visitors to respect nature and local communities.
+            </p>
+        </section>
+
+        <section class="feedback-section">
+            <h2>Share Your Travel Interests</h2>
+            <p>
+                Tell us what you would like to explore in Zambales.
+            </p>
+
+            <form id="feedback-form" action="form-action.html" method="get">
+                <div class="form-group">
+                    <label for="visitor-name">Your Name</label>
+                    <input
+                        type="text"
+                        id="visitor-name"
+                        name="name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="visitor-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="visitor-email"
+                        name="email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="visitor-interest">What interests you most?</label>
+                    <select id="visitor-interest" name="interest" required>
+                        <option value="" disabled selected>Select an interest</option>
+                        <option value="Beaches">Beaches</option>
+                        <option value="Islands">Islands</option>
+                        <option value="Mountains">Mountains and Hiking</option>
+                        <option value="Nature">Nature and Wildlife</option>
+                        <option value="Culture">Local Culture</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="visitor-message">Your Message</label>
+                    <textarea
+                        id="visitor-message"
+                        name="message"
+                        rows="5"
+                        placeholder="Share your thoughts or travel interests..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="primary-button form-submit">
+                    Submit Feedback
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h2>Explore Zambales</h2>
+                <p>Discover the Beauty of Zambales</p>
+                <p>Zambales, Philippines</p>
+            </div>
+
+            <div class="developer-info">
+                <p>Developed by Lex Jared Gagatam</p>
+                <p>&copy; <span id="current-year"></span> Explore Zambales</p>
+                <p>Last Modified: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

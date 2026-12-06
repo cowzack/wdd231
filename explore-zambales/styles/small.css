@@ -1,0 +1,592 @@
+
+/* =================================
+   EXPLORE ZAMBALES - MOBILE STYLES
+================================= */
+
+:root {
+    --primary-color: #17466b;
+    --secondary-color: #1b7075;
+    --accent-color: #f2e5c9;
+    --dark-color: #263238;
+    --light-color: #f5f7f8;
+    --white: #ffffff;
+    --border-color: #d5dce1;
+
+    --heading-font: "Poppins", sans-serif;
+    --body-font: "Roboto", sans-serif;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+    line-height: 1.3;
+}
+
+header {
+    background-color: var(--white);
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.site-branding {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.site-branding img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.site-branding h1 {
+    font-size: 1.25rem;
+    color: var(--primary-color);
+}
+
+.site-branding p {
+    font-size: 0.75rem;
+    color: var(--secondary-color);
+}
+
+#menu-button {
+    display: block;
+    margin: 1rem 0 0 auto;
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+#navigation {
+    display: none;
+}
+
+#navigation.open {
+    display: block;
+}
+
+#navigation ul {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+}
+
+#navigation a {
+    display: block;
+    padding: 0.8rem;
+    color: var(--primary-color);
+    font-weight: 500;
+    border-bottom: 1px solid var(--border-color);
+}
+
+#navigation a.active,
+#navigation a:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+main {
+    min-height: 60vh;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: 2rem 1.25rem;
+    background-color: var(--primary-color);
+    background-image:
+        linear-gradient(rgba(23, 70, 107, 0.72), rgba(23, 70, 107, 0.72)),
+        url("../images/hero.webp");
+    background-position: center;
+    background-size: cover;
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.2s ease;
+}
+
+.primary-button {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+.primary-button:hover {
+    background-color: var(--white);
+}
+
+.secondary-button {
+    margin-top: 1.5rem;
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.secondary-button:hover {
+    background-color: var(--primary-color);
+}
+
+.welcome-section,
+.featured-section {
+    padding: 3rem 1.25rem;
+    text-align: center;
+}
+
+.welcome-section h2,
+.featured-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.7rem;
+}
+
+.welcome-section p,
+.featured-section > p {
+    max-width: 750px;
+    margin: 0 auto 1.5rem;
+}
+
+.featured-section {
+    background-color: var(--white);
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 2rem auto;
+}
+
+footer {
+    padding: 2rem 1.25rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+footer h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.developer-info {
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 0.9rem;
+}
+
+.destination-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.destination-card-content {
+    padding: 1.25rem;
+}
+
+.destination-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.destination-location {
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.destination-category {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 20px;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* DESTINATIONS PAGE */
+
+.page-heading {
+    padding: 3rem 1.25rem;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.page-heading h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.page-heading p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.destinations-section {
+    padding: 3rem 1.25rem;
+    text-align: center;
+}
+
+.destinations-section > h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.filter-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 350px;
+    margin: 0 auto 1.5rem;
+    text-align: left;
+}
+
+.filter-container label {
+    font-weight: 700;
+}
+
+.filter-container select {
+    padding: 0.7rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--dark-color);
+}
+
+#destination-count {
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+/* TRAVEL GUIDE PAGE */
+
+.guide-section,
+.packing-section {
+    padding: 3rem 1.25rem;
+}
+
+.guide-section > h2,
+.packing-section > h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.guide-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    max-width: 1100px;
+    margin: 2rem auto 0;
+}
+
+.guide-card {
+    padding: 1.5rem;
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.guide-card h3 {
+    color: var(--secondary-color);
+    margin-bottom: 0.75rem;
+}
+
+.packing-section {
+    background-color: var(--white);
+    text-align: center;
+}
+
+.packing-section > p {
+    margin-bottom: 1.5rem;
+}
+
+#packing-list {
+    max-width: 550px;
+    margin: 0 auto 1.5rem;
+    text-align: left;
+}
+
+#packing-list li {
+    padding: 0.9rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+#packing-list label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+}
+
+#packing-list input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--secondary-color);
+}
+
+#packing-progress {
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+/* ABOUT AND FORM PAGES */
+
+.about-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem 1.25rem;
+}
+
+.about-section h2,
+.feedback-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.about-section p {
+    margin-bottom: 1rem;
+}
+
+.mission-section {
+    max-width: none;
+    background-color: var(--white);
+    text-align: center;
+}
+
+.feedback-section {
+    padding: 3rem 1.25rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.feedback-section > h2,
+.feedback-section > p {
+    text-align: center;
+}
+
+.feedback-section > p {
+    margin-bottom: 2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--dark-color);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 2px;
+}
+
+.form-submit {
+    border: none;
+    cursor: pointer;
+}
+
+.form-result-section {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 4rem 1.25rem;
+    text-align: center;
+}
+
+.form-result-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.submission-details {
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    text-align: left;
+}
+
+.submission-details p {
+    margin-bottom: 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+.details-button {
+    display: block;
+    margin-top: 1rem;
+    padding: 0.65rem 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.details-button:hover {
+    background-color: var(--secondary-color);
+}
+
+#destination-dialog {
+    width: min(90%, 500px);
+    margin: auto;
+    padding: 0;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+}
+
+#destination-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+.dialog-content {
+    padding: 2rem;
+}
+
+.dialog-content h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.dialog-content p {
+    margin-bottom: 1rem;
+}
+
+#close-dialog {
+    display: block;
+    margin-left: auto;
+    padding: 0.4rem 0.7rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    cursor: pointer;
+}
+
+/* WEATHER SECTION */
+
+.weather-section {
+    padding: 3rem 1.25rem;
+    text-align: center;
+    background-color: var(--accent-color);
+}
+
+.weather-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.weather-card {
+    max-width: 400px;
+    margin: 2rem auto 1rem;
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.weather-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.weather-temperature {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+.weather-description {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.weather-updated {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: #555555;
+}
+
+.weather-attribution {
+    font-size: 0.85rem;
+}
+
+.weather-attribution a {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
